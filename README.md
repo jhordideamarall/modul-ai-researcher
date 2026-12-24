@@ -25,3 +25,5 @@ uv run --no-project --with markdown --with latex2mathml --with pygments bahan/ra
 Lalu buka `index.html`.
 
 Tokoh, toko, dan semua chat adalah rekaan. Huruf Manrope memakai lisensi SIL Open Font License.
+
+Dibuat oleh **Jhordi Deamarall**, 2026.
