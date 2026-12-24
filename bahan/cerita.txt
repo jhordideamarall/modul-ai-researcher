@@ -1,0 +1,241 @@
+@@ sortir | Chat yang tidak pernah tidur
+Setiap malam, toko kue Bu Ratna tutup jam sembilan. Tapi HP-nya terus berbunyi. Pesanan masuk bercampur dengan pertanyaan, spam, dan salah kirim.
+R: 187 chat. Ada yang pesan, ada yang cuma tanya, ada yang salah kirim.
+R: Kemarin satu pesanan kue ulang tahun kelewat. Chatnya tenggelam.
+D: Biar aku bantu, Bu.
+---
+Bantu Bu Ratna. Baca chatnya, lalu masukkan ke kelompok yang benar.
+Perhatikan juga **bagaimana** kamu memutuskannya. Kamu akan membutuhkannya sebentar lagi.
+[main:sortir]
+---
+**Bagaimana caramu tahu?** Coba jelaskan ke orang yang belum pernah melihat chat seumur hidupnya.
+Susah, ya? Kamu bisa melakukannya, tapi sulit menjelaskannya. Seperti naik sepeda.
+D: Kalau aku bikin mesin yang bisa memilah sendiri, bisa nggak ya?
+Itu pertanyaan yang sama dengan pertanyaan para peneliti AI. Mereka sudah memikirkannya lebih dari 60 tahun. Kita ikuti jejak mereka.
+---
+Q: Mana yang termasuk classification? ;; *Menentukan sebuah email itu spam atau bukan | Betul. Ada satu masukan, lalu mesin memilih satu dari beberapa kelas yang sudah ditentukan. ;; Menulis balasan email dari nol | Itu generation: mesin membuat teks baru, bukan memilih kelas. ;; Menebak harga rumah dalam rupiah | Itu regression: hasilnya angka, bukan kelas.
+---
+U: Email | Memisahkan pesan penting dari spam ;; Layanan pelanggan | Mengirim keluhan ke orang yang tepat, bukan ke bagian penjualan ;; Media sosial | Menandai komentar kasar sebelum dibaca orang lain
+!! Classification | Memasukkan sesuatu ke kelas yang tepat. Kamu baru saja melakukannya dengan tangan.
+
+@@ aturan | Mesin yang cuma bisa menurut
+D: Gampang! Aku kasih mesinnya daftar kata. Kalau ada kata "mau", berarti pesanan.
+Mesin seperti ini disebut **rule-based system**. Ia melakukan persis yang kamu suruh. Tidak lebih, tidak kurang.
+---
+Pilih kata kuncinya. Kalau sebuah chat mengandung kata itu, mesin menandainya sebagai pesanan. Ada 60 chat yang menunggu.
+Dari 60 chat itu, 36 bukan pesanan. Artinya mesin yang selalu menjawab "bukan pesanan" pun sudah benar 36. Itu **baseline**-mu. Kalahkan.
+[main:aturan]
+---
+Terasa, kan? Tambah satu kata, sebagian pesanan tertangkap. Tapi chat lain ikut terseret.
+"**Mau** pesan kue" itu pesanan. "**Mau** nawarin kemasan" bukan. Katanya sama, maksudnya beda.
+---
+S: 1966 | Mesin yang pura-pura mengerti | Joseph Weizenbaum membuat ELIZA, program yang mengobrol dengan aturan sederhana. Kalau kamu bilang "aku sedih", ia menjawab "kenapa kamu sedih?". Suatu hari sekretarisnya mencoba, lalu meminta Weizenbaum keluar ruangan karena ingin mengobrol berdua saja. Padahal ELIZA tidak mengerti apa-apa.
+---
+Q: Sebuah aplikasi pendeteksi penipuan mengaku accuracy-nya 98%. Ternyata 98% transaksi memang bukan penipuan. Apa artinya? ;; *Belum tentu berguna, karena baseline-nya juga 98% | Betul. Mesin yang selalu menjawab "bukan penipuan" juga dapat 98%, dan tidak menangkap satu penipu pun. ;; Aplikasinya hampir sempurna | Coba hitung nilai mesin yang selalu menjawab "bukan penipuan". ;; Aplikasinya salah 98% | Accuracy adalah bagian yang benar, bukan yang salah.
+---
+U: Mesin telepon | "Tekan 1 untuk tagihan, tekan 2 untuk gangguan" ;; Balasan otomatis | Chat berisi kata "alamat" langsung dibalas alamat toko ;; Kapan cukup pakai ini | Kalau aturannya jelas dan jarang berubah, seperti diskon di atas nominal tertentu
+!! Baseline | Nilai cara paling sederhana. AI baru layak dibicarakan kalau mengalahkannya.
+
+@@ contoh | Belajar dari salah
+R: Kamu dulu belajar jalan juga nggak pakai daftar aturan, Mas. Kamu jatuh, bangun, jatuh lagi.
+D: Berarti mesinnya jangan dikasih aturan. Dikasih **contoh** saja!
+Bayangkan setiap chat jadi satu titik. Titik biru adalah pesanan. Titik oranye bukan. Tugas mesin: menarik satu garis yang memisahkan keduanya.
+---
+Coba kamu dulu. Geser kedua ujung garisnya sampai tidak ada titik di sisi yang salah.
+Garis pemisah ini disebut **decision boundary**.
+[main:garis]
+---
+Sekarang giliran mesin. Ia mulai asal-asalan. Setiap kali ada titik di sisi yang salah, garisnya bergeser sedikit. Cuma itu caranya.
+Proses ini disebut **training**.
+[main:perceptron]
+---
+S: 1958 | Mesin yang bikin heboh | Frank Rosenblatt memperkenalkan perceptron, mesin yang belajar dengan cara tadi. The New York Times memberitakan bahwa Angkatan Laut Amerika berharap mesin itu kelak bisa berjalan, bicara, melihat, dan menulis. Padahal saat itu ia baru bisa membedakan pola sederhana.
+---
+Q: Apa beda machine learning dengan rule-based system? ;; *Machine learning menemukan aturannya sendiri dari contoh | Betul. Manusia memberi contoh beserta jawabannya, mesin mencari polanya. ;; Machine learning tidak pernah salah | Ia justru belajar dari kesalahan, dan tetap bisa salah pada data baru. ;; Machine learning tidak butuh data | Kebalikannya. Tanpa contoh, tidak ada yang bisa dipelajari.
+---
+U: Bank | Mengenali transaksi kartu yang tidak biasa dari contoh transaksi lama ;; Properti | Memperkirakan harga rumah dari rumah yang sudah terjual ;; Toko | Menebak barang yang akan habis dari penjualan bulan lalu
+!! Machine learning | Mesin yang belajar dari contoh, bukan dari daftar aturan.
+
+@@ gunung | Turun gunung sambil tutup mata
+D: Kalau garisnya cuma satu, gampang. Kalau yang harus digeser ada ribuan, mesinnya tahu dari mana mau geser ke mana?
+Bayangkan kamu di gunung yang tertutup kabut tebal, dan mau turun ke desa. Kamu tidak bisa melihat apa-apa.
+Tapi kakimu bisa merasakan **tanahnya miring ke mana**. Jadi kamu melangkah ke arah yang turun. Rasakan lagi. Melangkah lagi.
+---
+Tinggi gunung adalah **loss**, yaitu seberapa salah mesinnya. Desa di lembah adalah tempat loss paling kecil.
+Panjang langkahmu disebut **learning rate**. Atur, lalu turun sampai desa.
+[main:gunung]
+---
+Learning rate terlalu kecil: capek, tidak sampai-sampai. Terlalu besar: melompati desa, mental ke sana kemari. Yang pas ada di tengah.
+Hampir semua AI yang kamu kenal belajar dengan cara ini. Bedanya, angka yang mereka geser, disebut **parameter**, jumlahnya bisa miliaran.
+---
+S: 1847 | Dimulai dari menghitung langit | Cara turun gunung ini ditulis oleh ahli matematika Prancis, Augustin-Louis Cauchy, untuk membantu perhitungan benda langit. Lebih dari seratus tahun sebelum ada AI.
+---
+Q: Saat training, loss naik-turun liar dan makin lama makin besar. Apa yang kamu coba dulu? ;; *Mengecilkan learning rate | Betul. Langkahnya terlalu panjang, jadi terus melompati lembah. ;; Membesarkan learning rate | Langkahnya akan makin panjang, dan lompatannya makin jauh. ;; Membiarkannya lebih lama | Kalau setiap langkah melempar lebih jauh, menunggu tidak menolong.
+---
+U: Rekomendasi video | Tebakannya diperbaiki dari video yang kamu tonton sampai habis ;; Perkiraan waktu tiba | Dikoreksi dari selisih tebakan dan waktu tiba yang sebenarnya ;; Penerjemah | Belajar dari pasangan kalimat dua bahasa
+!! Gradient descent | Menurunkan loss selangkah demi selangkah, dengan mengikuti arah yang paling menurun.
+
+@@ salju | Musim dingin
+Semua orang senang. Uang mengalir ke penelitian AI.
+Lalu ada yang mengajukan satu teka-teki kecil.
+---
+Titik biru berkumpul di tengah. Titik oranye mengelilinginya. Coba pisahkan dengan satu garis lurus.
+Beri usaha terbaikmu, minimal tiga kali geser.
+[main:donat]
+---
+S: 1969 | Pesta berakhir | Bukan salahmu. Satu garis lurus memang tidak bisa. Marvin Minsky dan Seymour Papert menulis buku yang membuktikan batas itu. Banyak orang mengira semua mesin seperti ini buntu, lalu minat dan dana menyusut. Masa sepi seperti itu dijuluki "AI winter".
+R: Kalau satu orang nggak kuat angkat meja, ya panggil temannya, Mas.
+---
+Bu Ratna benar. Satu garis tidak cukup? **Pakai beberapa**, lalu gabungkan. Setiap penarik garis disebut **neuron**.
+Pilih jumlah neuron, tekan Latih, dan cari jumlah paling sedikit yang berhasil memisahkan semua titik.
+[main:jaringan]
+---
+S: 1986 | Salju mencair | David Rumelhart, Geoffrey Hinton, dan Ronald Williams menunjukkan cara melatih banyak layer sekaligus. Kalau hasil akhirnya salah, kesalahannya dibagi mundur ke semua neuron yang ikut bekerja. Namanya backpropagation, dan hampir semua AI modern masih memakainya.
+---
+Q: Kenapa beberapa neuron bisa memisahkan titik tadi, padahal satu tidak bisa? ;; *Gabungan beberapa garis bisa membentuk batas yang melengkung | Betul. Setelah melewati activation function, garis-garis itu bisa digabung menjadi bentuk tertutup. ;; Karena neuron yang banyak menghafal lebih cepat | Yang berubah adalah bentuk batas yang bisa dibuat, bukan kecepatannya. ;; Karena datanya diganti | Datanya persis sama.
+---
+U: Kunci wajah | HP mengenali wajahmu walaupun kamu memakai kacamata ;; Suara jadi teks | Pesan suara diubah menjadi tulisan ;; Pabrik | Kamera menemukan barang yang retak atau salah cetak
+!! Neural network | Banyak neuron sederhana yang bekerja sama. Cara membagi kesalahannya disebut backpropagation.
+
+@@ peta | Rumah untuk setiap kata
+D: Bu, mesinnya cuma ngerti angka. "Brownies" itu angka berapa?
+R: Lho, brownies ya tetangganya nastar. Masa tetangganya hari Sabtu?
+Lagi-lagi Bu Ratna benar. Bayangkan sebuah peta. Setiap kata punya alamat. Kata yang mirip tinggal berdekatan.
+---
+Mesin tidak pernah mencicipi kue. Ia hanya membaca 3.000 chat, lalu memperhatikan **kata apa yang sering muncul di sekitar kata apa**.
+Tekan tombolnya, lalu jawab pertanyaan yang muncul.
+[main:peta]
+---
+S: 1957 | Kenali dari temannya | Ahli bahasa John Rupert Firth menulis kalimat yang kini terkenal: kamu akan mengenal sebuah kata dari siapa yang menemaninya. Puluhan tahun kemudian, mesin membuktikan idenya. Tidak ada yang memberi tahu mesin bahwa brownies itu kue.
+---
+Q: Pelanggan mengetik "hadiah buat mama", padahal di tokomu tertulis "kado ibu". Kenapa embedding bisa menemukannya? ;; *Karena alamat kedua frasa itu berdekatan | Betul. Pencarian membandingkan jarak antar vector, bukan mencocokkan huruf. ;; Karena mesin memperbaiki salah ketik | Tidak ada yang salah ketik di sini. Katanya memang berbeda. ;; Karena semua sinonim ditulis manual | Itu rule-based. Embedding mempelajarinya dari teks.
+---
+U: Pencarian toko online | Mengetik "kado ibu" memunculkan hampers, walaupun katanya berbeda ;; Musik | Menyarankan lagu yang mirip dengan yang sering kamu dengar ;; Kantor | Mencari dokumen lama dari maknanya, tanpa ingat nama berkasnya
+!! Embedding | Alamat setiap kata, ditulis sebagai deretan angka (vector). Alamat dekat berarti makna mirip.
+
+@@ tebak | Permainan tebak lanjutan
+Lanjutkan kalimat ini: "Satu, dua, tiga, ..."
+Kamu langsung tahu, kan? Sekarang: "Bu, mau pesen bolu ..."
+Mungkin *pandan*. Mungkin *gulung*. Jarang sekali *sepatu*. Kamu baru saja melakukan pekerjaan ChatGPT.
+---
+S: 1913 | Menghitung huruf dalam puisi | Andrey Markov membaca 20.000 huruf pertama puisi *Eugene Onegin* dan menghitungnya dengan tangan. Ia ingin tahu: setelah huruf hidup, seberapa sering muncul huruf mati? Ternyata huruf sebelumnya memberi petunjuk tentang huruf berikutnya.
+---
+Ini bukan rekaman. Ada GPT kecil sungguhan yang sekarang berjalan **di dalam HP atau laptopmu**. Ia belajar dari 16.000 chat toko kue.
+Ketik awal kalimatmu sendiri, lalu lanjutkan minimal dua kali. Coba ubah **temperature**-nya: rendah berarti main aman, tinggi berarti nekat.
+[main:gpt]
+---
+Dulu ia tidak bisa apa-apa. Geser **training steps** dari awal sampai akhir, dan lihat ia tumbuh.
+[main:tumbuh]
+---
+Perhatikan: ia bisa menulis kalimat yang rapi tapi aneh. Ia tidak berbohong. Ia hanya memilih huruf yang **terdengar cocok**, dan tidak tahu mana yang benar.
+Pada AI besar, jawaban yang terdengar yakin padahal salah disebut **hallucination**.
+---
+Q: ChatGPT memberimu judul buku dan nama penulis yang ternyata tidak ada. Kenapa bisa begitu? ;; *Ia menyusun lanjutan yang terdengar masuk akal, bukan mengecek fakta | Betul. Karena itu angka, nama, dan kutipan selalu perlu kamu periksa. ;; Ia sengaja menipumu | Tidak ada niat di sana. Yang ada adalah probability kata berikutnya. ;; Internetmu lambat | Koneksi tidak mengubah isi jawabannya.
+---
+U: Keyboard HP | Menyarankan kata berikutnya saat kamu mengetik ;; AI assistant | Menulis draf email, merangkum, dan menjelaskan ;; Yang harus diwaspadai | Jangan percaya angka, nama, atau kutipan dari AI sebelum kamu cek
+!! Language model | Mesin penebak lanjutan. ChatGPT dan Claude dasarnya sama, hanya jauh lebih besar dan dilatih lagi supaya bisa membantu. Yang di sini punya sekitar 107 ribu parameter.
+
+@@ perhatian | Senter di ruangan gelap
+D: Bu, kalau chatnya panjang, mesinnya bingung harus lihat yang mana.
+R: Ibu juga nggak baca semuanya, Mas. Ibu cari yang penting dulu.
+---
+Baca chat ini, lalu ketuk kata yang menjelaskan arti "**itu**".
+[main:itu]
+---
+Matamu melompat ke belakang, ke kata yang penting. Kata lain kamu lewati. Seolah kamu memegang senter di ruangan gelap.
+AI modern juga punya senter, namanya **attention**. Setiap kali mau menebak, ia menyorot bagian yang menurutnya penting.
+Senternya ada banyak. Satu senter disebut **attention head**.
+---
+Ini attention milik GPT kecil tadi. Garis tebal berarti sorotannya kuat.
+Coba minimal tiga huruf atau head yang berbeda, dan bandingkan ke mana mereka melihat.
+[main:senter]
+---
+S: 2017 | Delapan orang, satu ide | Delapan peneliti menulis paper berjudul *Attention Is All You Need*, permainan kata dari lagu The Beatles. Rancangan mereka diberi nama Transformer. Huruf T di ChatGPT adalah singkatan dari nama itu.
+---
+Q: "Kemarin aku pesan nastar, bisa ganti alamatnya?" Untuk memahami "nya", mesin perlu apa? ;; *Menengok ke kata sebelumnya yang relevan | Betul. Attention memberi weight lebih besar ke kata seperti "pesan" dan "nastar". ;; Hanya membaca kata terakhir | "Nya" sendirian tidak berarti apa-apa. ;; Menghapus kata yang panjang | Panjang kata tidak menunjukkan penting atau tidaknya.
+---
+U: Terjemahan | Kata "bisa" diterjemahkan sesuai kalimatnya: mampu, atau racun ;; Ringkasan | Menemukan bagian penting dari dokumen yang panjang ;; Chatbot | Mengingat pesanan yang kamu sebut lima pesan sebelumnya
+!! Attention | Cara mesin memilih bagian mana yang perlu dilihat saat menebak.
+
+@@ bohong | Nilai 100 yang bohong
+D: Bu! Mesinku dapat nilai **100**! Dites 900 chat, benar semua!
+R: Pasang sekarang!
+Besok malamnya mesin dipasang. Dari 24 pesanan sungguhan, 4 terlewat. Dan 11 chat biasa malah ditandai sebagai pesanan.
+R: Katanya 100...
+---
+Selidiki sendiri. Di kiri ada **training data**, contoh yang dipakai mesin untuk belajar. Di kanan ada **test data**, soal ujiannya.
+Temukan empat pasangan yang mirip.
+[main:detektif]
+---
+Ketahuan. Soal ujiannya hampir sama dengan contoh latihannya. Mesin tidak pintar. Ia **menghafal**, dan itu disebut **overfitting**.
+Seperti murid yang dapat bocoran soal. Nilainya 100, tapi begitu soalnya diganti, ia bingung.
+[main:nilai]
+---
+S: 2021 | Mesin yang salah belajar | Saat pandemi, banyak tim membuat AI pembaca foto paru-paru untuk COVID. Peneliti Cambridge memeriksa 62 di antaranya. Tidak satu pun layak dipakai di rumah sakit. Sebagian memakai foto anak-anak untuk contoh "sehat" dan foto orang dewasa untuk contoh "COVID". Mesinnya jadi belajar membedakan anak dan dewasa.
+---
+Ada satu jebakan lagi: **hoki**. Di sini ada 20 model yang sama persis. Tidak ada yang lebih pintar.
+Uji mereka dengan soal sedikit (20 atau kurang), lalu dengan soal banyak (500 atau lebih). Lihat siapa juaranya.
+[main:hoki]
+---
+Selalu ada juara, padahal mereka kembar. Kalau **sample size** kecil, yang menang cuma yang beruntung. Makin banyak soal, makin jujur nilainya.
+---
+Q: Penjual AI bilang produknya "akurat 99%". Pertanyaan pertama yang paling penting? ;; *Diuji dengan data siapa, dan apakah data itu pernah dilihat saat training? | Betul. Tanpa itu, angka 99% belum berarti apa-apa untuk bisnismu. ;; Berapa harga langganannya? | Penting, tapi harga tidak memberi tahu apakah ia bekerja. ;; Pakai komputer apa? | Komputernya tidak membuat test data jadi jujur.
+---
+U: Membeli aplikasi AI | Tanya: angka 99% itu diuji dengan data siapa? Minta dicoba dengan datamu ;; Membaca berita | Cek apakah AI-nya diuji di tempat sungguhan atau hanya di komputer pembuatnya ;; A/B test iklan | Dua iklan dengan hasil hampir sama belum tentu ada pemenangnya
+!! Data leakage | Test data yang sudah pernah dilihat saat training. Nilainya tinggi, tapi bohong.
+
+@@ giliran | Giliranmu meneliti
+Kamu sudah melihat cara kerja mesin dan cara mesin menipu. Sekarang kamu yang meneliti.
+Peneliti punya satu kebiasaan: mereka **menulis hypothesis dulu**, baru melihat hasil. Supaya tidak bisa pura-pura "sudah kuduga".
+---
+GPT kecil tadi punya beberapa bagian. Aku mencabutnya satu per satu, lalu melatihnya lagi. Ini disebut **ablation**.
+Menurutmu, mana yang paling merusak kalau dicabut? Ketuk dari yang **paling parah**.
+[main:ablasi]
+---
+Itulah riset: punya pertanyaan, menebak, mencoba, lalu mau mengaku kalau salah.
+Sekarang kembali ke Bu Ratna. Mesin Dimas masih sering salah. Tapi mesin juga tahu **seberapa yakin** dirinya. Angkanya disebut **confidence**.
+R: Kalau dia ragu, suruh tanya Ibu saja.
+---
+Atur **confidence threshold**: kapan mesin boleh memutuskan sendiri. Sisanya masuk ke Bu Ratna.
+Coba minimal tiga posisi, lalu pilih yang paling masuk akal menurutmu.
+[main:yakin]
+---
+Tidak ada jawaban yang sempurna. Threshold rendah: mesin banyak salah. Threshold tinggi: Bu Ratna tetap begadang. Memilih titik tengahnya adalah keputusan **manusia**.
+R: Jadi mesinnya bukan pengganti Ibu, ya. Teman jaga malam.
+D: Iya, Bu. Dan sekarang Ibu bisa tidur.
+---
+Q: Kapan confidence threshold sebaiknya dibuat tinggi? ;; *Saat satu kesalahan sangat mahal, misalnya membaca hasil medis | Betul. Lebih banyak yang diperiksa manusia, lebih sedikit kesalahan yang lolos. ;; Saat kesalahannya sepele dan jumlah datanya besar | Di situ threshold rendah lebih masuk akal, karena manusia tidak sanggup membaca semuanya. ;; Selalu setinggi mungkin | Kalau semuanya ditanyakan ke manusia, mesinnya tidak membantu.
+---
+U: Membaca struk dan KTP | Foto yang jelas diproses langsung, yang buram diperiksa orang ;; Layanan pelanggan | AI menjawab pertanyaan umum, manusia menangani keluhan ;; Rumah sakit | AI menandai foto yang perlu dilihat lebih dulu, dokter yang memutuskan
+!! Human-in-the-loop | Mesin mengerjakan yang jelas, manusia memegang yang meragukan.
+
+@@ pakai | Sekarang, pakai untuk apa?
+Kamu sudah tahu cara kerjanya. Pertanyaan berikutnya lebih penting: **di pekerjaanmu, apa yang layak diserahkan ke AI?**
+Bu Ratna sudah menjawabnya. Mesin memilah chat yang jelas, Bu Ratna memegang yang meragukan.
+---
+Pilih bidang yang paling dekat denganmu.
+Perhatikan dua baris terakhirnya: cara mengujinya, dan bagian yang harus tetap kamu pegang sendiri.
+[main:kasus]
+---
+Pikirkan **satu pekerjaan nyata** yang ingin kamu serahkan ke AI. Lalu jawab empat pertanyaan ini.
+Kalau banyak jawaban "tidak", itu juga hasil yang bagus. Kamu baru saja menghemat waktu.
+[main:saring]
+
+@@ jalan | Kamu mau jadi peneliti AI?
+AI researcher kerjanya mirip yang baru kamu lakukan. Mereka mencari hal yang **belum ada yang tahu**, mencobanya, lalu menceritakan hasilnya dengan jujur.
+---
+Ini catatan dari semua yang kamu kerjakan di toko Bu Ratna.
+[main:rekap]
+---
+Bidang penelitiannya macam-macam. Jawab empat pertanyaan, dan lihat titik mulai yang cocok untukmu.
+[main:kuis]
+---
+**Apakah harus kerja di perusahaan besar?** Tidak. Melatih AI besar memang butuh uang sangat banyak. Tapi memeriksa AI, menemukan kelemahannya, atau mengujinya untuk bahasa Indonesia bisa dimulai dari satu laptop.
+**Apakah harus punya gelar?** Untuk banyak lab besar, gelar sangat membantu. Untuk mulai meneliti sendiri, yang dilihat orang adalah karyamu.
+**Dari mana uangnya?** Bagian yang jujur: independent researcher jarang punya gaji tetap. Banyak yang sambil bekerja, mencari research grant, atau menerima proyek. Mulailah sebagai sampingan.
+---
+Lima langkah pertama, berurutan. Tidak perlu semuanya minggu ini. Mulai dari yang pertama.
+[main:langkah]
+---
+Terima kasih sudah menemani Bu Ratna. Kalau ada orang yang masih mengira AI itu sihir, kirimkan cerita ini.
+[main:bagikan]

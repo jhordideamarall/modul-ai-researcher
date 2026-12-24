@@ -1,0 +1,289 @@
+@@ 00b
+D: Bu, aku ubah resepnya, terus bolunya jadi enak. Berarti resepku benar, kan?
+R: Kamu ganti gulanya, ganti ovennya, ganti loyangnya. Yang bikin enak yang mana?
+> Dimas baru saja kena jebakan pertama setiap peneliti. Ia mengubah tiga hal sekaligus, jadi tidak tahu mana yang bekerja.
+U: Kapan berguna | Setiap kali kamu mau tahu apakah sebuah perubahan benar-benar berhasil: iklan, resep, harga, atau AI
+- Pertanyaan yang bagus itu seperti "siapa yang makan kue di meja jam 3 sore?". Bukan "kenapa ya kue suka hilang?".
+- Satu hal kamu ubah. Satu hal kamu ukur. Sisanya jangan disentuh.
+- Penyebab yang bersembunyi. Es krim dan orang tenggelam sama-sama naik di musim panas, tapi es krim tidak menenggelamkan siapa-siapa.
+- Tulis tebakanmu di kertas dulu, lalu tutup. Dengan begitu kamu tidak bisa curang pada diri sendiri.
+- Seperti buku resep yang mencatat bolu gosong juga, supaya tidak gosong dua kali.
+@@ 01
+D: Bu, jarak brownies ke nastar itu berapa meter?
+R: Meter apanya? Itu kue, bukan rumah.
+> Ingat peta kata? Setiap kata punya alamat. Bagian ini mengajarimu menulis alamatnya, lalu mengukur jaraknya dengan angka.
+U: Dipakai untuk | Pencarian berdasarkan makna, rekomendasi produk, dan mengenali gambar yang mirip
+- Alamat sebuah kata, ditulis sebagai deretan angka.
+- Dua orang menunjuk ke arah yang sama? Angkanya besar. Menunjuk ke arah berlawanan? Angkanya minus.
+- Tabel angka yang mengerjakan banyak perbandingan sekaligus, seperti kasir yang menghitung banyak belanjaan dalam satu kali jalan.
+- Komputer otomatis menggandakan daftar yang pendek supaya cocok dengan yang panjang. Praktis, tapi kadang salah menggandakan.
+- Kalau semua baris tabel cuma kelipatan satu baris, cukup simpan satu baris itu. Hemat tempat.
+- Kalau mencari teman yang sejalan, lihat arah tujuannya, bukan seberapa keras suaranya.
+- Hampir semua error di bab ini berasal dari tabel yang salah bentuk.
+@@ 02
+D: Aku sudah di gunung, kabutnya tebal. Terus ngitung miringnya gimana?
+R: Ya maju sedikit, terus rasakan: naik apa turun?
+> Ingat turun gunung sambil tutup mata? Di sini kamu belajar menghitung kemiringan tanah dengan angka, supaya mesin bisa turun sendiri.
+U: Dipakai untuk | Melatih semua mesin di bab berikutnya, dan mencari setelan terbaik untuk harga atau stok
+- Kalau aku geser sedikit, hasilnya berubah seberapa banyak? Itu saja.
+- Roda gigi kecil memutar roda gigi besar. Kalikan pengaruhnya satu per satu.
+- Panah yang menunjuk ke arah paling menanjak. Kita jalan ke arah kebalikannya.
+- Langkah terlalu pendek tidak sampai. Langkah terlalu panjang terpental.
+- Bola yang menggelinding tidak berhenti tiap ketemu kerikil. Mesin juga bisa diberi dorongan seperti itu.
+- Mencicipi satu sendok sudah cukup untuk tahu sup kurang asin. Tidak perlu menghabiskan sepanci.
+- Coba tiga langkah dengan kalkulator. Setelah itu, rumusnya tidak menakutkan lagi.
+- Kalau loss tidak turun, biasanya salahnya ada di salah satu dari empat ini.
+@@ 03
+D: Mesinnya bilang 41 persen huruf k. Itu maksudnya yakin atau nggak?
+R: Kayak Ibu nebak cuaca. Mendung, ya bawa payung, tapi belum tentu hujan.
+> Ingat permainan tebak lanjutan? Batang-batang persen itu tidak muncul begitu saja. Di sini kamu menghitungnya sendiri.
+U: Dipakai untuk | Mengatur seberapa kreatif jawaban AI, dan membaca seberapa yakin sebuah mesin
+- Nilai mentah diubah jadi potongan kue. Semua potongan kalau disatukan jadi satu kue utuh.
+- Mesin dihukum kecil kalau yakin dan benar. Dihukum besar kalau yakin tapi salah.
+- Murid yang belum belajar pasti menebak asal. Nilainya bisa kita hitung sebelum ujian.
+- Arah perbaikannya sederhana sekali: tebakanmu dikurangi jawaban yang benar.
+- Seberapa membingungkan sebuah tebakan. Memilih dari 2 pintu lebih mudah daripada dari 50 pintu.
+- Ini satu putaran belajar yang utuh. Mesin mengulanginya jutaan kali.
+- Loss yang aneh adalah petunjuk. Baca angkanya dulu sebelum mengubah kode.
+@@ 04
+D: Bu, mejanya sudah keangkat. Tapi tadi miring, salah siapa?
+R: Dilihat dari belakang, Mas. Yang paling miring, itu yang geser duluan.
+> Ingat musim dingin AI? Saljunya mencair karena cara membagi kesalahan mundur ke semua yang ikut mengangkat. Sekarang kamu membuat mesinnya.
+U: Dipakai untuk | Pengenalan suara, wajah, tulisan tangan, dan hampir semua AI modern
+- Satu petugas kecil yang menjumlahkan petunjuk, lalu memutuskan mau menyala atau tidak.
+- Tanpa tekukan, seratus garis lurus tetap jadi satu garis lurus. Tekukan inilah yang membuat lengkungan bisa terbentuk.
+- Gambar perjalanan angka, dari awal sampai hasil. Lalu kita telusuri jalannya pulang.
+- Sekali jalan pulang, semua orang langsung tahu bagian kesalahannya.
+- Pesan berantai: kalau tiap orang berbisik makin pelan, orang terakhir tidak mendengar apa-apa.
+- Maju untuk menebak, mundur untuk mencari siapa yang harus berubah.
+- Mesin gradient buatan sendiri jarang salah total. Biasanya hanya salah di satu pola.
+@@ 05
+D: Programnya jalan, Bu! Nggak ada tulisan error!
+R: Oven Ibu juga nyala. Kuenya tetap bantat.
+> Ingat mesin yang belajar dari salah? Di sini kamu melatihnya dengan benar, dan belajar curiga ketika semuanya terlihat baik-baik saja.
+U: Dipakai untuk | Membuat mesin yang tetap benar saat bertemu data baru, bukan hanya di laptop pembuatnya
+- Tebak, lihat salahnya, geser sedikit, ulangi. Persis seperti garis yang bergeser sendiri di bab 3.
+- Buku latihan, ulangan harian, dan ujian akhir. Ujian akhir cuma boleh dibuka sekali.
+- Kurva ini seperti termometer. Bentuknya memberi tahu mesinmu sedang sakit apa.
+- Periksa dari yang paling gampang dulu, seperti mengecek colokan sebelum membongkar kulkas.
+- Kesalahan paling bahaya adalah yang diam saja.
+- Cara mencegah murid menghafal: jangan biarkan ia bergantung pada satu catatan saja.
+- Mulai pelan, lalu lari, lalu melambat menjelang garis akhir.
+- Jangan mencoba semua kombinasi. Cari yang paling berpengaruh dulu.
+@@ 06
+D: Mesinnya baca huruf satu-satu, Bu. Lama banget.
+R: Ya dipotong-potong dong, kayak lapis legit. Jangan per remah.
+> Ingat AI kecil yang menebak huruf demi huruf? AI besar membaca potongan yang lebih panjang. Di sini kamu membuat alat pemotongnya.
+U: Dipakai untuk | Menghitung biaya memakai AI. Banyak layanan AI menagih per token
+- Tebak potongan berikutnya. Ulangi terus. Dari situ muncul kalimat.
+- Per huruf terlalu kecil, per kata terlalu besar. Potongan yang pas ada di tengah.
+- Dua potongan yang sering jalan berdua, kita jadikan satu.
+- Pemotong yang dilatih dari chat akan rapi memotong chat, tapi berantakan memotong surat resmi.
+- Setelah huruf "q", tebak apa? Mesin ini cuma melihat satu huruf ke belakang.
+- Setiap token mendapat alamatnya sendiri.
+- Seberapa kaget mesin membaca kalimatmu? Itulah yang dihitung di sini.
+- Kesalahan token tidak memunculkan error. Hasilnya hanya jadi sedikit aneh.
+@@ 07
+D: Aku mau bikin senternya sendiri, Bu. Yang bisa nyorot kata penting.
+R: Boleh. Asal jangan nyorot jawaban di halaman belakang.
+> Ingat senter di ruangan gelap? Ini bab paling seru, dan paling berat. Kamu membuat senternya dari nol, dan di akhir punya GPT kecil buatan sendiri.
+U: Dipakai untuk | Chatbot, penerjemah, perangkum, dan pembuat kode
+- Kata "itu" tidak berarti apa-apa sampai kamu menengok ke belakang.
+- Seperti di perpustakaan: kamu punya pertanyaan, buku punya judul di punggungnya, dan isinya baru dibaca kalau cocok.
+- Tutup jawaban di sebelah kanan dengan kertas, supaya mesin benar-benar menebak.
+- Satu senter mencari nama kue, satu lagi mencari hari. Lebih banyak mata, lebih banyak yang terlihat.
+- Satu lantai pabrik: lihat sekeliling, pikirkan, teruskan ke lantai berikutnya.
+- "Ibu makan ikan" dan "ikan makan Ibu" memakai kata yang sama. Urutan mengubah segalanya.
+- Makin panjang ceritanya, makin banyak pasangan kata yang harus dilihat.
+- Sebelum memasak, hitung dulu bahannya. Kalau jumlahnya meleset, ada yang salah.
+- Transformer yang salah tetap bisa jalan dan tetap bisa belajar sedikit. Itu yang membuatnya berbahaya.
+- Mesinnya sudah bisa bicara. Sekarang tanya: ia mengerti, atau cuma pandai meniru?
+@@ 08
+D: Mesinku pinter ngelanjutin kalimat, tapi kalau ditanya malah balik nanya.
+R: Baru lulus sekolah itu. Belum pernah kerja di toko.
+> AI yang baru dilatih itu seperti lulusan baru: banyak membaca, belum tahu cara membantu. Bagian ini tentang masa magangnya.
+U: Dipakai untuk | Membuat AI menjawab sesuai gaya dan aturan bisnismu
+- Baca buku sebanyak-banyaknya, lalu diajari menjawab, lalu diberi tahu jawaban mana yang disukai.
+- Coba jelaskan baik-baik dulu. Kalau belum bisa, beri contekan. Melatih ulang itu pilihan terakhir.
+- Dari semua tebakan, mau pilih yang paling aman atau yang agak nekat?
+- Tidak perlu menulis ulang seluruh buku. Tempel saja catatan kecil di pinggirnya.
+- Kenali dulu masalahnya: kurang tahu, kurang gaya, atau kurang jelas perintahnya?
+- Fine-tuning paling sering gagal karena datanya, bukan karena metodenya.
+@@ 09
+D: Mesin A dapat 82, mesin B dapat 79. A lebih pintar!
+R: Kemarin Ibu menang arisan. Berarti Ibu jago arisan?
+> Ingat 20 mesin kembar yang selalu punya juara? Di sini kamu belajar membedakan yang pintar dari yang sekadar hoki.
+U: Dipakai untuk | Memutuskan pemenang uji iklan, dan membandingkan dua AI dengan adil
+- Nilai ujian itu tebakan tentang kemampuan. Makin sedikit soalnya, makin goyah tebakannya.
+- Pura-pura ujian ulang ribuan kali dengan soal yang ada, lalu lihat nilainya bergoyang sejauh mana.
+- Adu lari di lintasan yang sama, bukan yang satu menanjak dan yang satu menurun.
+- Angka ini menjawab: kalau semuanya cuma hoki, seberapa aneh hasil seperti ini?
+- Perbedaan kecil butuh kaca pembesar yang besar. Kaca pembesarnya adalah jumlah soal.
+- Lempar dadu 20 kali, pasti ada yang keluar enam. Itu bukan bakat.
+- Hasil bisa goyah karena soalnya, bisa juga karena latihannya. Periksa dua-duanya.
+- Cukup kalkulator HP. Tidak perlu gelar statistik.
+- Angka yang sama bisa ditulis jujur atau menyesatkan.
+@@ 10
+D: Nilaiku 100 lagi, Bu. Tapi sekarang aku nggak percaya.
+R: Nah. Itu baru pintar.
+> Ingat nilai 100 yang bohong? Di sini kamu membuat kebohongannya sendiri, lalu membongkarnya.
+U: Dipakai untuk | Memeriksa klaim penjual AI sebelum kamu membayar
+- Mesin yang sama persis bisa terlihat jenius atau biasa saja, tergantung soal ujiannya.
+- Soal ujian yang sudah bocor, dengan berbagai cara yang tidak kelihatan.
+- Satpam yang tidak pernah menangkap siapa pun juga "jarang salah tangkap". Jadi ukur dua hal: yang tertangkap dan yang salah tangkap.
+- Kalau dua guru memberi nilai berbeda, jangan salahkan muridnya. Perbaiki dulu cara menilainya.
+- AI boleh jadi juri, tapi jurinya juga harus diuji.
+- Baca kesalahan mesin satu per satu. Membosankan, tapi di sinilah harta karunnya.
+- Salah tangkap dan salah lepas punya harga yang berbeda. Hitung dulu harganya.
+- Kalau hasilnya terlalu bagus, curigai dulu sebelum dirayakan.
+@@ 11
+D: Ada yang bilang nemu cara baru, Bu. Hebat banget katanya.
+R: Sudah kamu coba sendiri belum?
+> Ingat waktu kamu menebak bagian mana yang paling penting? Di sini kamu membaca temuan orang lain dan mengujinya dengan cara yang sama.
+U: Dipakai untuk | Menilai apakah sebuah cara baru layak kamu ikuti
+- Seperti memilih film: lihat posternya, tonton cuplikannya, baru tonton sampai habis.
+- Delapan pertanyaan untuk orang yang bilang "punyaku paling hebat".
+- Masak ulang resep orang lain. Kalau rasanya beda, ada langkah yang tidak ditulis.
+- Cabut satu bahan, lalu cicipi lagi. Sekarang kamu tahu gunanya.
+- "Naik 12%" bisa berarti banyak, bisa juga hampir tidak berarti apa-apa.
+- Reproduction yang gagal belum tentu berarti paper-nya salah.
+@@ 12
+D: Bu, pertanyaan ini belum ada yang jawab. Di internet juga nggak ada.
+R: Kalau begitu, kamu yang jawab.
+> Ini proyek sungguhan pertamamu. Semua yang kamu pelajari bertemu di sini.
+U: Hasilnya | Data dan tulisan yang bisa dipakai siapa pun yang membuat chatbot bahasa Indonesia
+- Apakah AI ikut bingung kalau kita mengetik "bsk ak mw 2 y kak"?
+- Pesan yang sama, ditulis dua gaya. Lalu bandingkan.
+- Delapan langkah, dari kertas kosong sampai tulisan jadi.
+- Hitung dulu jumlah pertanyaannya, baru tekan tombol jalan.
+- Kesalahan proyek pertama biasanya bukan di kodenya.
+- Mesin penguji yang memberi soal ke AI, mencatat jawabannya, dan menghitung nilainya.
+- Ceritakan hasilmu seperti bercerita: ada masalah, ada cara, ada akhir.
+- Sebelum tamu datang, cek dapurnya sekali lagi.
+- Satu jawaban yang bagus selalu melahirkan pertanyaan baru.
+@@ 13
+D: Aku nggak kerja di perusahaan AI. Emang ada yang mau dengerin?
+R: Kue Ibu juga nggak pakai merek. Orang datang karena enak.
+> Peneliti mandiri dikenal lewat karyanya. Bagian ini tentang cara memperlihatkan karyamu, dan cara tetap bisa makan.
+U: Hasilnya | Karya yang bisa dilihat calon klien, tempat kerja, atau pemberi dana
+- Orang percaya pada yang bisa mereka periksa sendiri.
+- Tempat menaruh karyamu supaya ditemukan orang.
+- Jangan bekerja sendirian terlalu lama. Tanya, dengan pertanyaan yang jelas.
+- Ini bagian jujurnya: dari mana uangnya.
+- Ikuti bagian yang membuatmu lupa waktu.
+- Kecil tapi selesai lebih baik daripada besar tapi tidak pernah jadi.
+@@ 14
+R: Kalau lupa artinya, buka halaman ini saja, Mas.
+> Kamus kecil dan daftar bacaan. Tidak perlu dihafal.
+- Satu bab, satu teman belajar.
+- Kata-kata sulit, dijelaskan dalam satu kalimat.
+@@ 00a
+D: Bu, aku jadi pengin bikin sendiri. Mulainya dari mana?
+R: Dari yang kecil. Ibu dulu juga mulai dari satu loyang.
+@@ 00c
+D: Bu, komputer itu nurut banget. Tapi cuma kalau disuruhnya pas.
+R: Kayak karyawan baru. Bilang "kocok telur", dia kocok sekalian sama kulitnya.
+> Python adalah cara menulis perintah yang tidak bisa disalahartikan. Kamu cukup menguasai sebagian kecilnya untuk mengikuti modul ini.
+U: Dipakai untuk | Semua latihan di modul ini, dan pekerjaan harian seperti merapikan data penjualan
+- Tempelkan label ke sebuah kotak. Setelah itu, sebut labelnya saja.
+- Daftar belanja, lalu "untuk setiap barang di daftar, lakukan ini".
+- Kalau hujan bawa payung. Kalau tidak, ya tidak usah.
+- Seperti buku telepon: cari namanya, dapat nomornya.
+- Resep yang ditulis sekali, lalu dipakai berkali-kali dengan bahan berbeda.
+- Satu cetakan kue, banyak kue. Bentuknya sama, isinya boleh beda.
+- Daripada menghitung satu per satu, hitung satu tabel sekaligus.
+- Pesan error itu petunjuk arah, bukan marah-marah.
+@@ L1
+D: Bu, GPT buatanku udah jalan. Tapi makin panjang chatnya, makin lemot.
+R: Kamu baca ulang semua chat dari atas tiap mau balas satu kata?
+> Itu persis yang terjadi. Bab ini berisi kebiasaan cerdik yang membuat model besar bisa menjawab dengan cepat dan hemat.
+U: Terasa saat | AI menjawab cepat walaupun percakapannya panjang, atau model besar bisa jalan di laptop
+- Mesinnya tetap sama. Yang diganti adalah onderdilnya.
+- Yang penting bukan "kamu duduk di kursi nomor berapa", tapi "seberapa jauh kamu dariku".
+- Catat hasil hitungan yang tadi, supaya tidak menghitung ulang.
+- Menulis harga Rp19.950 sebagai "dua puluh ribuan". Lebih singkat, dan hampir sama benarnya.
+- Tidak semua pegawai harus ikut melayani setiap pembeli. Cukup dua yang paling cocok.
+- Bagian yang hemat selalu punya jebakannya sendiri.
+@@ L2
+D: Kalau modelnya kubikin seribu kali lebih besar, pasti lebih pintar kan, Bu?
+R: Ovennya juga harus seribu kali lebih besar. Listriknya siapa yang bayar?
+> Peneliti tidak menebak. Mereka membuat beberapa kue kecil dulu, melihat polanya, lalu menghitung biaya kue besarnya.
+U: Dipakai untuk | Menentukan ukuran model, jumlah data, dan jumlah GPU sebelum anggaran dikeluarkan
+- Dari tiga kue kecil, tebak hasil kue raksasa. Bisa, tapi jangan terlalu percaya diri.
+- Koki hebat dengan sedikit bahan, atau koki biasa dengan bahan melimpah? Ada titik imbangnya.
+- Belajar butuh meja yang jauh lebih luas daripada sekadar menjawab.
+- Kalau mejanya sempit, kerjakan sedikit-sedikit lalu gabungkan.
+- Satu pesanan raksasa dibagi ke banyak dapur. Repotnya ada di saling menunggu.
+- Bahan busuk tetap busuk, sebanyak apa pun.
+@@ L3
+D: Mesinnya sudah bisa balas chat. Tapi kok jutek ya, Bu?
+R: Karena nggak ada yang bilang ke dia mana balasan yang enak dibaca.
+> Sulit menjelaskan seperti apa balasan yang ramah. Tapi kalau disuruh memilih satu dari dua, semua orang bisa. Dari pilihan seperti itulah model belajar.
+U: Terasa saat | ChatGPT dan Claude menjawab dengan sopan, runtut, dan menolak permintaan berbahaya
+- Sulit membuat kue juara. Gampang bilang mana yang lebih enak.
+- Buat juri tiruan yang meniru seleramu.
+- Kejar nilai dari juri, tapi jangan sampai lupa cara bicara yang normal.
+- Lewati juri tiruannya. Belajar langsung dari pilihan orang.
+- Kesopanan bisa diajarkan, dan ada harganya.
+- Tidak semua masalah butuh cara yang rumit.
+- Kalau jurinya tidak sepakat, muridnya pasti bingung.
+@@ L4
+R: Mas, mesinmu bilang kita buka sampai jam 11 malam. Sejak kapan?
+D: Dia nggak tahu, Bu. Jadi dia ngarang.
+> Orang pintar pun perlu membuka catatan. Bab ini mengajari mesin mencari catatan yang benar dulu, baru menjawab.
+U: Dipakai untuk | Chatbot layanan pelanggan, pencarian dokumen kantor, dan asisten yang menyebut sumbernya
+- Ujian boleh buka buku. Asal bukunya ketemu.
+- Sobek catatan jadi beberapa kartu. Jangan terlalu kecil, jangan terlalu besar.
+- Satu mencari kata yang sama, satu mencari maksud yang sama.
+- Dua orang memberi peringkat. Yang selalu di atas biasanya memang bagus.
+- Sebelum menyalahkan koki, periksa dulu bahannya sampai atau tidak.
+- Beri catatan yang tepat, dan beri izin untuk bilang "tidak tahu".
+- Kalau jawabannya salah, cari tahu salahnya di tahap mana.
+@@ L5
+D: Sekarang mesinnya bisa cek stok, catat pesanan, sama kirim tagihan sendiri, Bu!
+R: Kirim uang juga bisa? Nah, yang itu tanya Ibu dulu.
+> Bu Ratna baru saja merancang pengaman terpenting untuk agent. Bab ini tentang memberi mesin tangan, dan mengatur apa yang boleh disentuhnya.
+U: Dipakai untuk | Asisten yang mengerjakan tugas berlangkah: memesan, merapikan data, atau memperbaiki kode
+- Chatbot memberi saran. Agent mengerjakannya.
+- Pikir, kerjakan, lihat hasilnya, ulangi.
+- Alat yang namanya jelas akan dipakai dengan benar.
+- Satu langkah jarang gagal. Lima puluh langkah hampir pasti ada yang gagal.
+- Surat dari orang asing bisa berisi perintah palsu. Jangan sampai mesinmu menurut begitu saja.
+- Sekali berhasil itu kebetulan. Dua puluh kali baru bukti.
+- Kalau resepnya sudah pasti, tidak perlu koki yang berpikir.
+@@ L6
+R: Mesin ini kok bisa tahu "sewa" lanjutannya "kamera"? Tahunya di sebelah mana?
+D: Nah itu, Bu. Kita bongkar aja.
+> Mesin tidak bisa ditanya alasannya. Tapi isinya bisa kita buka, kita tempel, dan kita lihat apa yang berubah.
+U: Dipakai untuk | Mencari penyebab kesalahan model, dan memeriksa apakah ia benar karena alasan yang benar
+- Tahu jawabannya benar itu bagus. Tahu kenapa benar itu lebih bagus.
+- Semua pegawai menulis di papan yang sama. Kita tinggal memotretnya.
+- Kalau isi papannya bisa ditebak, berarti informasinya memang ada di sana.
+- Potong pembicaraannya di tengah, lalu tanya: menurutmu jawabannya apa?
+- Tukar satu catatan, lalu lihat apakah jawabannya ikut tertukar.
+- Beberapa bagian kecil bekerja sama seperti roda gigi.
+- Satu laci berisi banyak barang. Kita cari cara memisahkannya.
+- Otak manusia suka cerita yang rapi. Justru itu bahayanya.
+@@ L7
+D: Bu, aku minta mesin gambarin kue ulang tahun. Kok bisa ya, padahal dia nggak pernah pegang kuas?
+R: Coba lihat awan lama-lama. Nanti juga kelihatan bentuk kelinci.
+> Mirip itu cara kerjanya. Mesin mulai dari bintik acak, lalu membersihkannya sedikit demi sedikit sampai muncul gambar.
+U: Dipakai untuk | Generator gambar dan video, pencarian foto dengan kata-kata, dan AI yang bisa membaca foto
+- Potong foto jadi kotak-kotak kecil, lalu baca seperti kata.
+- Foto bolu dan kata "bolu" diajari duduk berdekatan.
+- Kotori gambarnya sendiri, lalu belajar membersihkannya.
+- Mulai dari bintik acak, bersihkan sedikit, ulangi seratus kali.
+- Kata-katamu jadi arah angin yang mendorong gambarnya.
+- Cantik itu gampang dilihat, tapi susah diukur.
+@@ L8
+R: Mesinnya bilang 99% yakin, tapi salah. Itu bohong atau gimana?
+D: Bukan bohong, Bu. Dia nggak tahu kalau dia nggak tahu.
+> Bab terakhir ini tentang pertanyaan yang paling penting sebelum mesin dipakai orang banyak: seberapa parah akibatnya kalau ia salah, dan bagaimana kita tahu?
+U: Dipakai untuk | Memeriksa AI sebelum dipakai di layanan kesehatan, keuangan, atau layanan pelanggan
+- "Kayaknya aman" bukan ukuran.
+- Kalau bilang 90% yakin, harus benar 9 dari 10 kali.
+- Satpam terlalu galak mengusir pembeli. Satpam terlalu santai meloloskan maling.
+- Mesin bisa ingat hal yang seharusnya tidak pernah ia lihat.
+- Coba bobol rumah sendiri sebelum orang lain mencobanya.
+- Rata-rata yang bagus bisa menyembunyikan orang yang dirugikan.
+- Tempel label isi dan peringatan, seperti di kemasan makanan.
