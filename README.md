@@ -1,8 +1,8 @@
-# Mesin yang belajar
+# Modul AI Researcher: Mesin yang belajar
 
 Kelas interaktif berbahasa Indonesia tentang cara kerja AI dan pekerjaan AI researcher.
 
-**[Buka kelasnya](https://jhordideamarall.github.io/mesin-yang-belajar/)**
+**[Buka kelasnya](https://jhordideamarall.github.io/modul-ai-researcher/)**
 
 Bu Ratna punya toko kue dan 187 chat yang belum dibalas. Kamu membantunya membuat AI, dari tebakan pertama sampai GPT kecil yang bekerja di browser.
 
