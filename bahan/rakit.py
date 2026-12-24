@@ -11,6 +11,7 @@ import praktik
 
 D = Path(__file__).resolve().parent
 T = D / "tampilan"
+IKON = base64.b64encode((T / "ikon.svg").read_bytes()).decode()
 PRAKTIK = [("00a", "mulai", "jalan"), ("00c", "python", "salju"), ("00b", "berpikir", "giliran"), ("01", "vektor", "peta"), ("02", "turunan", "gunung"), ("03", "peluang", "tebak"),
            ("04", "jaringan", "salju"), ("05", "melatih", "contoh"), ("06", "potongan", "tebak"), ("07", "transformer", "perhatian"), ("08", "asisten", "aturan"),
            ("09", "statistik", "hoki"), ("10", "menguji", "bohong"), ("11", "menguji-ulang", "giliran"), ("12", "proyek", "sortir"),
@@ -189,7 +190,7 @@ RINGKAS = "Pahami cara kerja AI lewat cerita toko kue, lalu buat AI kecilmu send
 (D.parent / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><title>Modul AI Researcher</title>
 <meta name="claude:search" content="Kelas interaktif berbahasa Indonesia tentang cara kerja AI dan pekerjaan peneliti AI. Bagian cerita untuk pembaca umum: membantu toko kue fiktif memilah chat, menggeser tali pemisah, turun gunung berkabut, dan memainkan GPT kecil di browser. Bagian praktik mulai dari Python dasar: 21 latihan coding, dari vector sampai RAG, agent, interpretability, dan diffusion. Bisa dikerjakan di Google Colab atau di Terminal. Sejenis explorable explanation atau kursus AI pemula.">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{RINGKAS}"><meta property="og:title" content="Modul AI Researcher"><meta property="og:description" content="{RINGKAS}"><meta property="og:type" content="website"><meta property="og:url" content="https://jhordideamarall.github.io/modul-ai-researcher/"><meta property="og:image" content="https://jhordideamarall.github.io/modul-ai-researcher/pratinjau.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{RINGKAS}"><meta property="og:title" content="Modul AI Researcher"><meta property="og:description" content="{RINGKAS}"><meta property="og:type" content="website"><meta property="og:url" content="https://jhordideamarall.github.io/modul-ai-researcher/"><meta property="og:image" content="https://jhordideamarall.github.io/modul-ai-researcher/pratinjau.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,{IKON}"><link rel="apple-touch-icon" href="ikon.png">
 <style>@font-face{{font-family:"Manrope";src:url(data:font/woff2;base64,{font}) format("woff2");font-weight:200 800;font-display:swap}}
 {(T / "gaya.css").read_text()}
 {(T / "praktik.css").read_text()}</style></head><body>
