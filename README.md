@@ -1,4 +1,4 @@
-# Modul AI Researcher: Mesin yang belajar
+# Modul AI Researcher
 
 Kelas interaktif berbahasa Indonesia tentang cara kerja AI dan pekerjaan AI researcher.
 
